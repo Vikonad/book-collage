@@ -48,7 +48,7 @@
             }
 
             .card h2 {
-                font-size: 1.8rem;
+                font-size: 2.5rem;
                 font-weight: 700;
                 color: #ffffff;
                 margin-bottom: 0.5rem;
@@ -56,7 +56,7 @@
 
             .card p {
                 color: #888888;
-                font-size: 0.95rem;
+                font-size: 1.5rem;
                 margin-bottom: 2rem;
             }
 
@@ -82,7 +82,6 @@
                 background-color: #1a1a1a;
             }
 
-            /* Original file input matches backend name="goodreads_csv" */
             .file-drop-area input[type="file"] {
                 position: absolute;
                 top: 0;
@@ -131,7 +130,6 @@
                 background-color: #cccccc;
             }
 
-            /* Replaced generic green with a sharp, high-contrast dark gray button for the final download layout */
             .btn-success {
                 background-color: #2d2d2d;
                 color: #ffffff;
@@ -182,6 +180,9 @@
                 border-top: 1px solid #2d2d2d;
                 padding-top: 2rem;
                 margin-top: 2rem;
+                display: flex;
+                flex-direction: column;
+                gap: 2rem;
             }
 
             .instructions h2 {
@@ -205,6 +206,23 @@
             }
 
             .instructions strong {
+                color: #ffffff;
+            }
+
+            /* --- Author Credits Styles --- */
+            .credits {
+                text-align: center;
+                font-size: 0.85rem;
+                color: #555555;
+            }
+
+            .credits a {
+                color: #888888;
+                text-decoration: none;
+                transition: color 0.2s ease;
+            }
+
+            .credits a:hover {
                 color: #ffffff;
             }
         </style>
@@ -277,10 +295,22 @@
                     </li>
                 </ol>
             </div>
+
+            <div class="credits">
+                <a href="https://vikonad.com" target="_blank" rel="noopener"
+                    >vikonad</a
+                >
+                |
+                <a
+                    href="https://github.com/vikonad/book-collage"
+                    target="_blank"
+                    rel="noopener"
+                    >github</a
+                >
+            </div>
         </footer>
 
         <script>
-            // Filename visual indicator listener
             const fileInput = document.getElementById("fileInput");
             const fileMsg = document.querySelector(".file-msg");
             fileInput.addEventListener("change", () => {
@@ -292,7 +322,6 @@
                 }
             });
 
-            // Original application fetch logic
             document
                 .getElementById("upload-form")
                 .addEventListener("submit", async (e) => {
