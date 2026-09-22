@@ -21,7 +21,7 @@ cd book-collage
 ```
 2. Start the local server:
 ```bash
-go run .
+go run cmd/book-collage/main.go
 ```
 After running either method, open http://localhost:8080 in your browser, upload your Goodreads CSV, and download your image!
 
