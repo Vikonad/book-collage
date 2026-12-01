@@ -16,6 +16,7 @@ RUN CGO_ENABLED=0 GOOS=linux go build -ldflags="-w -s -extldflags '-static'" -o 
 # Stage 2: Clean runtime environment
 FROM alpine:3.24.4
 RUN apk add --no-cache ca-certificates
+RUN addgroup -S app && adduser -S -G app app
 USER app
 WORKDIR /app
 
