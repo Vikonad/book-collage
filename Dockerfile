@@ -14,7 +14,7 @@ COPY . .
 RUN CGO_ENABLED=0 GOOS=linux go build -ldflags="-w -s -extldflags '-static'" -o book-collage ./cmd/book-collage
 
 # Stage 2: Clean runtime environment
-FROM alpine:3.19
+FROM alpine:3.24.4
 RUN apk add --no-cache ca-certificates
 
 WORKDIR /app
