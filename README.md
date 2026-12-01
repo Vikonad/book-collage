@@ -1,3 +1,5 @@
+**Live demo:** https://book-collage.vikonad.com
+
 # Goodreads Collage Generator 📚
 
 A small web app written in **Go** that turns your Goodreads CSV export into a 1200×1200 PNG with your reading stats (to-read, read, total) and your currently-reading list.
