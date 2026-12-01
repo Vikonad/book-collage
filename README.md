@@ -16,7 +16,7 @@ docker run -d -p 8080:8080 --name reading-collage vikonad/book-collage:latest
 ### Method 2: Running with Go locally
 1. Clone the repository:
 ```bash
-git clone [https://github.com/vikonad/book-collage.git](https://github.com/vikonad/book-collage.git)
+git clone https://github.com/vikonad/book-collage.git
 cd book-collage
 ```
 2. Start the local server:
